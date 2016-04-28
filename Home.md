@@ -102,15 +102,17 @@ Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet
 
 ## Eingabe über Taster ##
 
-   Bindevorgang
-   Taster beim Einschalten gedrückt halten bis grüne LED leuchtet. Wenn grüne LED leuchtet Taster loslassen.
-   --> grüne LED blitzt (Binden-Vorbereitung)
-   Modell für das Binden vorbereiten (Akku anschliessen)
-   Taster gedrückt halten (Binden beginnt) bis Modell gebunden ist.
+### Bindevorgang ###
+ 
+* Taster beim Einschalten gedrückt halten bis grüne LED leuchtet.
+* Wenn grüne LED leuchtet Taster loslassen. --> Binden-Vorbereitung (grüne LED blitzt)
+* Modell für das Binden vorbereiten (Akku anschliessen)
+* Taster drücken und gedrückt halten (Binden beginnt) bis Modell gebunden ist.
 
-   Recihweitentest:
-   Taster im Betrieb für mind. 5s gedrückt halten: Reichweitentest wird gestartet (Taster kann nun losgelassen werden)
-   Taster für mind. 5s gedrückt halten: um Reichweitentest zu beenden
+### Reichweitentest ###
+
+* Taster im Betrieb für mind. 5s gedrückt halten --> Reichweitentest wird gestartet (Taster kann nun losgelassen werden)
+* Taster für mind. 5s gedrückt halten --> Reichweitentest wird beendet
 
 
 ##  Meldungen über LEDs ##
