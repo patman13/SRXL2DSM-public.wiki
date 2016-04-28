@@ -1,36 +1,7 @@
-
--------------------------------------------------------------------------------------------------------
-
-# SRXL2DSM Software #
-
-Patrick Breidenbach, Germany, 03-2016
-
-![](https://licensebuttons.net/l/by-nd/3.0/de/88x31.png)
-
-Dieses Werk ist lizenziert unter einer
-Creative Commons Namensnennung-Keine Bearbeitung 3.0 Deutschland Lizenz.
-
-[http://creativecommons.org/licenses/by-nd/3.0/de/](http://creativecommons.org/licenses/by-nd/3.0/de/)
-
-
-This work is licensed under a
-Creative Commons Attribution-NoDerivs 3.0 Germany License.
-
-[http://creativecommons.org/licenses/by-nd/3.0/de/deed.en](http://creativecommons.org/licenses/by-nd/3.0/de/deed.en)
-
--------------------------------------------------------------------------------------------------------
-
-## Kurzbeschreibung ##
-
-Konverter für Multiplex SRXL nach Spektrum DSM-TX-Modul
-
-Dieses Programm liest die Daten von SRXL per HW-UART ein, passt die Daten an und
-sendet die Daten per Software-UART an ein Spektrum-DSM-Modul.
  
- 
-## Hardware ##
+# Hardware #
 
-### Benötigte Teile ###
+## Benötigte Teile ##
 
 * DSM-Sendemodul
 * Arduino Mini Pro 3,3V
@@ -43,7 +14,7 @@ sendet die Daten per Software-UART an ein Spektrum-DSM-Modul.
 * optional: Gehäuse (z.B. Kemo G01B)
 
 
-### Schaltplan ###
+## Schaltplan ##
 
                            .-------------------.      
                            |                   |
@@ -80,9 +51,9 @@ sendet die Daten per Software-UART an ein Spektrum-DSM-Modul.
                                                            |                |
                                                           ---              ---
 
-### Pinbelegung der verschiedenen DSM-Module ###
+## Pinbelegung der verschiedenen DSM-Module ##
 
-#### Short Range Modul X10EMTX ####
+### Short Range Modul X10EMTX ###
 
 Dieses Modul ist im Sender MLP4DSM verbaut.
 
@@ -100,7 +71,7 @@ Anleitung MLP4DSM: [http://www.e-fliterc.com/ProdInfo/Files/EFLH3000-Manual.pdf]
 Es gibt mindestens zwei Versionen des Moduls, die man optisch nicht unterscheiden kann. Erkennen kann man es an dem Quarz des Senders. Ist ein 4,194 MHz verbaut, erwartet das Modul eine Baudrate von 131 kBaud. Der Wert des Quarz des anderen Moduls ist aktuell nicht bekannt.
 
 
-#### Full Range Modul X1TXN, X1TXO ####
+### Full Range Modul X1TXN, X1TXO ###
 
 Dieses Modul ist in den folgenden Sendern verbaut: DX4, DX4e, DX5e, DX6i, HP6DSM und LP5DSM
 
@@ -118,16 +89,16 @@ Anleitung DX4e: [https://www.spektrumrc.com/ProdInfo/Files/SPMR4400-Manual.pdf](
 * Baudrate: 125 kBaud
 
 
-## Flashen der Software auf das Arduino-Board ##
+# Flashen der Software auf das Arduino-Board #
 
 Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet werden.
 
 [http://xloader.russemotto.com/](http://xloader.russemotto.com/ "XLoader")
 
 
-## Bedienung ##
+# Bedienung #
 
-### Eingabe über Taster ###
+## Eingabe über Taster ##
 
    Bindevorgang
    Taster beim Einschalten gedrückt halten bis grüne LED leuchtet. Wenn grüne LED leuchtet Taster loslassen.
@@ -140,7 +111,7 @@ Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet
    Taster für mind. 5s gedrückt halten: um Reichweitentest zu beenden
 
 
-###  Meldungen über LEDs ###
+##  Meldungen über LEDs ##
 
      Normaler Betrieb:		grün
 
@@ -157,9 +128,9 @@ Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet
                                                            ****    ****    ****
 
 
-## Vorbereitungen an der Fernsteueranlage ##
+# Vorbereitungen an der Fernsteueranlage #
   
-### SRXL Version des Empfängers ###
+## SRXL Version des Empfängers ##
 Es gibt bei Multiplex zwei Versionen des SRXL Protokolls.
 (siehe: [http://www.multiplex-rc.de/service/downloads/schnittstellenbeschreibungen.html?eID=dam_frontend_push&docID=4233](http://www.multiplex-rc.de/service/downloads/schnittstellenbeschreibungen.html?eID=dam_frontend_push&docID=4233 "SRXL-MULTIPLEX V2"))
 
@@ -167,7 +138,7 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
 **Aktuell wird nur die Version 1 unterstützt.**
                                                      
-### SRXL (serielle Servoausgabe) am Empfänder aktivieren ###
+## SRXL (serielle Servoausgabe) am Empfänder aktivieren ##
 
 * MULTIPLEX Launcher starten
 * Unter „Weitere Einstellungen -> Optionen…“ folgenden Menüpunkt auswählen:
@@ -178,7 +149,7 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 * MULTIPLEX Launcher schließen, Empfänger abstecken.
 
 
-### Kanal-Zuordnung am Sender ###
+## Kanal-Zuordnung am Sender ##
 
     | Kanal | Funktion    | Reverse |
     |-------|-------------|---------|
