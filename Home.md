@@ -51,6 +51,11 @@
                                                            |                |
                                                           ---              ---
 
+## Pinbelegung des Arduino Mini Pro ##
+
+![Pinbelegung Arduino Mini Pro ](www.arduino.cc/en/uploads/Main/ArduinoProMini_Front_3v3.jpg)
+(C) Arduino [Creative Commons Attribution ShareAlike 3.0]
+
 ## Pinbelegung der verschiedenen DSM-Module ##
 
 ### Short Range Modul X10EMTX ###
