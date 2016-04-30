@@ -53,7 +53,7 @@
 
 ## Pinbelegung des Arduino Mini Pro ##
 
-[[images/ArduinoProMini_Front_3v3.jpg]]
+[[images/ArduinoProMini_Front_3v3.jpg]] 
 
 (C) Arduino [Creative Commons Attribution ShareAlike 3.0]
 
