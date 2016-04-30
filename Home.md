@@ -53,7 +53,7 @@
 
 ## Pinbelegung des Arduino Mini Pro ##
 
-![](images/ArduinoProMini_Front_3v3.jpg)
+![Arduino Mini Pro](images/ArduinoProMini_Front_3v3.jpg)
 (C) Arduino [Creative Commons Attribution ShareAlike 3.0]
 
 
@@ -167,6 +167,5 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
     | 2     | Querruder   | ja      |
     | 3     | Höhenruder  | nein    |
     | 4     | Seitenruder | ja      |     
-
 
 
