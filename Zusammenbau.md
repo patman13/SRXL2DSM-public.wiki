@@ -1,3 +1,2 @@
 
-![Funcub](images/funcub_.jpg)
-
+![Arduino](ArduinoProMini_Front_3v3.jpg)
