@@ -101,8 +101,9 @@ Anleitung DX4e: [https://www.spektrumrc.com/ProdInfo/Files/SPMR4400-Manual.pdf](
 Die Software kann hier herunter geladen werden:
 [https://github.com/patman13/SRXL2DSM-public/releases](https://github.com/patman13/SRXL2DSM-public/releases "Releases")
 
-Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet werden:
-[http://xloader.russemotto.com/](http://xloader.russemotto.com/ "XLoader")
+Um das hex-File in das Arduino-Board zu flashen, kann zum Beispiel eines der beiden Programme verwendet werden:
+* PC: [http://xloader.russemotto.com/](http://xloader.russemotto.com/ "XLoader")
+* Mac: [http://paulkaplan.me/HexUploader/](http://paulkaplan.me/HexUploader/ "HexUploader")
 
 
 # Bedienung #
