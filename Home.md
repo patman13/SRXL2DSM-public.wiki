@@ -8,11 +8,22 @@
 * Duo-LED rot/grün
 * 2x Widerstand 220R
 * Taster
-* Multiplex-Empfänger, der SRXL unterstützt
+* Multiplex-Empfänger, der SRXL unterstützt   1)
 * Akku (2s-Lipo, z.B. Hacker TOPFUEL ECO-RX 500-2S Pack)
 * Schalter zum Abschalten der Versorgungsspannung
 * optional: Gehäuse (z.B. Kemo G01B)
 
+1) folgende Empfänger sind zu empfehlen
+RX-4/9 FLEXX:
+(Straßenpreis um 40,- Euro)
+gibt 13 Kanäle aus
+SRXL v2 (noch nicht unterstützt!!!)
+kein Rückkanal
+
+RX-5 M-LINK/RX-7 M-LINK:
+(Straßenpreis um 60,- Euro)
+SRXL v1
+Rückkanal zur Überwachung der Akku-Spannung
 
 ## Schaltplan ##
 
@@ -169,3 +180,9 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
     | 2     | Querruder   | ja      |
     | 3     | Höhenruder  | nein    |
     | 4     | Seitenruder | ja      |     
+
+
+## Empfänger-Akku-Spannung Warnung einstellen ##
+
+Damit man rechtzeitig mitbekommt, wann der Akku des Umsetzer-Moduls zur Neige geht, sollte man einen Alarm am Sende oder Empfänger einstellen.
+
