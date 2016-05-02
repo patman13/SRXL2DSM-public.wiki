@@ -14,6 +14,7 @@ Zum Entfernen die Trennwand an den Seiten mit einem Fräser vom Gehäuserand tre
 # Komponenten verbinden
 
 Die Komponenten nach dem Schalpplan verdrahten.
+Den Schalter für die Versorgungsspannung in die Plus-Leitung der Servoverlängerung einbauen und zwischen Akku und Empfänger stecken.
 
 # Komponenten ins Gehäuse einbauen
 
