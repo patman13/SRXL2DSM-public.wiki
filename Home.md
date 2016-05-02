@@ -10,6 +10,8 @@
 * Taster
 * Multiplex-Empfänger, der SRXL unterstützt   1)
 * Akku (2s-Lipo, z.B. Hacker TOPFUEL ECO-RX 500-2S Pack)
+* Servokabel 10cm
+* Servoverlängerung 10cm
 * Schalter zum Abschalten der Versorgungsspannung
 * optional: Gehäuse (z.B. Kemo G01B)
 
