@@ -3,7 +3,7 @@
 ## Trennwand für Batteriefach entfernen
 
 Wird die Trennwand des Batteriefachs entfernt, hat man mehr Platz zum Einbau der Komponenten.
-Zum Entfernen die Trennwand an den Seiten mit einem Fräser vom Gehäuserand trennen. Dnach rechts und links der Trennwand entlang mit einem Tapetenmesser einritzen und dann die Trennwand mit einer Zange herausbrechen.
+Zum Entfernen die Trennwand an den Seiten mit einem Fräser vom Gehäuserand trennen. Danach rechts und links der Trennwand entlang mit einem Tapetenmesser einritzen und dann die Trennwand mit einer Zange herausbrechen.
 
 ## Gehüseöffnungen herstellen.
 
