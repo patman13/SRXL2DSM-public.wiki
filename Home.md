@@ -65,6 +65,8 @@ RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Üb
 
 ## Pinbelegung der verschiedenen DSM-Module ##
 
+**Aktuell wird nur das Full Range Modul unterstützt.**
+
 ### Short Range Modul X10EMTX ###
 
 Dieses Modul ist im Sender MLP4DSM verbaut.
@@ -179,4 +181,3 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 ## Empfänger-Akku-Spannung Warnung einstellen ##
 
 Damit man rechtzeitig mitbekommt, wann der Akku des Umsetzer-Moduls zur Neige geht, sollte man einen Alarm am Sende oder Empfänger einstellen.
-
