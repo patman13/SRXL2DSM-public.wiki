@@ -11,7 +11,7 @@ Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann sch
 
 
 
-# Schaltplan
+## Schaltplan
 
 
                   .-------------------.
@@ -39,7 +39,7 @@ Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann sch
 
 
 
-# Pinbelegung des Pushbutton Power Switch Moduls
+## Pinbelegung des Pushbutton Power Switch Moduls
 
 ![](https://a.pololu-files.com/picture/0J6761.1200.jpg?a49cd139840f29608e58b4b0a77dd58f)
 © Pololu Corporation
