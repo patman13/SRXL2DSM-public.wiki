@@ -172,12 +172,12 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
 ## Kanal-Zuordnung am Sender ##
 
-    | Kanal | Funktion    | Reverse |
-    |-------|-------------|---------|
-    | 1     | Gas         | nein    |
-    | 2     | Querruder   | ja      |
-    | 3     | Höhenruder  | nein    |
-    | 4     | Seitenruder | ja      |     
+    | Kanal | Funktion    | Reverse | Servoweg
+    |-------|-------------|---------|-------------|
+    | 1     | Gas         | nein    | -75% / +75%
+    | 2     | Querruder   | ja      | +75% / -75%
+    | 3     | Höhenruder  | nein    | -75% / +75%
+    | 4     | Seitenruder | ja      | +75% / -75%     
 
 
 ## Empfänger-Akku-Spannung Warnung einstellen ##
