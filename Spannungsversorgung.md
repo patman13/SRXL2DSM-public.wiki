@@ -35,7 +35,7 @@ Wer einen normalen Schalter verwendet, landet auch nach 15 Minuten Inaktivität 
                   |                   |         |
                   |                 B |---------'
                   |                   |
-                  |               OFF |-----------o ShutDown (from uC)
+                  |               OFF |----------<o ShutDown (from uC)
                   |                   |
                   '-------------------'
               Pololu Pushbutton Power Switch
