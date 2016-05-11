@@ -16,7 +16,7 @@ Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann sch
 
                   .-------------------.
                   |                   |
-                  |                   |              M-Link
+                  |                   |            M-Link RX
                   |                   |              .---.
      .------------| V_in        V_out |----------------o | VCC
      |            |                   |              |   |
