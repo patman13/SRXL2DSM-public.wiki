@@ -1,6 +1,6 @@
 # Spannungsversorgung 
 
-Die Spannungsversorgung für das Modul wird normalerweise mit einem Schalter ein- und aus geschaltet. Dann muss man natürlich auch daran denken, es auszuschalten.
+Die Spannungsversorgung für das Modul wird normalerweise mit einem Schalter ein- und ausgeschaltet. Dann muss man natürlich auch daran denken, es auszuschalten.
 
 Wer vergesslich ist kann sich ein Power Supply Modul besorgen und nach dem folgenden Schaltplan anschliessen.
 
