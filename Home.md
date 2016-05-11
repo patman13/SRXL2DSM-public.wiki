@@ -23,7 +23,7 @@ RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Üb
 
                            .-------------------.      
                            |                   |
-          M-Link           |                   |       Spektrum-DSM-Module
+         M-Link RX         |                   |       Spektrum-DSM-Module
            .---.           |                   |              .---.
       Data | o-------------| RX            11  |----------------o | RX
            |   |           |                   |              |   |
