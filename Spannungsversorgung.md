@@ -2,10 +2,10 @@
 
 Die Spannungsversorgung für das Modul wird normalerweise mit einem Schalter ein- und ausgeschaltet. Dann muss man natürlich auch daran denken, es auszuschalten.
 
-Wer vergesslich ist kann sich ein Power Supply Modul besorgen und nach dem folgenden Schaltplan anschliessen.
+Wer vergesslich ist, kann sich ein Power Supply Modul besorgen und nach dem folgenden Schaltplan anschliessen.
 
 Dann wird das Modul mit einem Taster ein- und ausgeschaltet.
-Wenn dass Modul 15 Minuten keine Signale mehr vom Sender Empfangen hat, dann schatet es sich selber ab.
+Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann schatet es sich selber ab.
 
 [Pushbutton Power Switch](https://www.pololu.com/product/2808)
 
