@@ -8,6 +8,7 @@ Dann wird das Modul mit einem Taster ein- und ausgeschaltet.
 Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann schatet es sich selber ab.
 
 [Pololu Pushbutton Power Switch](https://www.pololu.com/product/2808)
+[Bezugsquelle](http://www.exp-tech.de/mini-pushbutton-power-switch-with-reverse-voltage-protection-lv)
 
 
 
