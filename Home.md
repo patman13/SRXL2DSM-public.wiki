@@ -134,19 +134,21 @@ Um das hex-File in das Arduino-Board zu flashen, kann zum Beispiel eines der bei
 
 ##  Meldungen über LEDs ##
 
-     Normaler Betrieb:		grün
+	Normaler Betrieb: grün
 
-     Binden-Vorbereitung:	grün blitzen              *    *   *   *   *   *
-                                                       *** *** *** *** *** ***
+	Pre-Binden:		grün Blitzen			   *    *   *   *   *   *
+											*** *** *** *** *** ***
+	Binden:			grün blinken schnell      **  **  **  **  **  **
+											**  **  **  **  **  **
 
-     Binden:				grün blinken schnell      **  **  **  **  **  **
-                                                        **  **  **  **  **  **
+	Rechweitentest:	rot blitzen                *    *   *   *   *   *
+											*** *** *** *** *** ***
 
-     Reichweitentest:		rot blitzen               *   *   *   *   *   *
-                                                       *** *** *** *** *** ***
+	Fehler:			rot blinken					****    ****    ****
+											****    ****    ****
 
-     Fehler:				rot blinken               ****    ****    ****
-                                                           ****    ****    ****
+	Shutdown:		rot/grün abwechselnd      	****    ****    ****
+											****    ****    ****
 
 
 # Vorbereitungen an der Fernsteueranlage #
