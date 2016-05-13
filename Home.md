@@ -64,6 +64,8 @@ RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Üb
 
 (C) Arduino [Creative Commons Attribution ShareAlike 3.0]
 
+[Arduino Mini Pro Pinout](http://i.stack.imgur.com/oOtkU.png)
+
 
 ## Pinbelegung der verschiedenen DSM-Module ##
 
