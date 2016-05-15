@@ -186,4 +186,5 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
 ## Empfänger-Akku-Spannung Warnung einstellen ##
 
-Damit man rechtzeitig mitbekommt, wann der Akku des Umsetzer-Moduls zur Neige geht, sollte man einen Alarm am Sende oder Empfänger einstellen.
+Damit man rechtzeitig mitbekommt, wann der Akku des Umsetzer-Moduls zur Neige geht, sollte man einen Alarm am Sender oder Empfänger einstellen.   
+z.B. 2s LiPo 6,6V
