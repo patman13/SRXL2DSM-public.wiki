@@ -11,7 +11,7 @@ Wenn dass Modul 15 Minuten keine Signale mehr vom Sender empfangen hat, dann sch
 [Bezugsquelle](http://www.exp-tech.de/mini-pushbutton-power-switch-with-reverse-voltage-protection-lv)
 
 Hinweis:
-Wer einen normalen Schalter verwendet, landet auch nach 15 Minuten Inaktivität im ShutDown-Mode. Die LED blinkt dann abwechslend rot-grün. Um das Modul weiter zu verwenden, muss es aus- und wieder einschalten.
+Auch wer einen normalen Schalter verwendet, landet nach 15 Minuten Inaktivität im ShutDown-Mode. Die LED blinkt dann abwechslend rot-grün. Um das Modul weiter zu verwenden, muss man es aus- und wieder einschalten.
 
 
 ## Schaltplan
