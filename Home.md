@@ -33,10 +33,10 @@ RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Üb
         '---'         |                   |              '---'
                       |                   |
                       |                   |
-                      |                 6 |----------o> ShutDown (to power supply, optional)
+                      |                 5 |----------o> ShutDown (to power supply, optional)
                       |                   |
                       |                   |                     
-                      |                 5 |--------------------------.
+                      |                 6 |--------------------------.
                       |                   |                          |
                       |                   |                          |
                       |                 7 |--------------.           |
