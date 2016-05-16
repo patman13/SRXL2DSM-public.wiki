@@ -11,6 +11,8 @@ Zum Entfernen die Trennwand an den Seiten mit einem Fräser vom Gehäuserand tre
 * Loch für Schiebeschalter heraus feilen.
 * Löcher für Status-LED und Taster des Empfängers bohren
 
+[[images/IMG_4322.jpg]]
+
 # Komponenten verbinden
 
 Die Komponenten nach dem Schalpplan verdrahten.
