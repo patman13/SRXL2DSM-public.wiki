@@ -13,6 +13,7 @@ Zum Entfernen die Trennwand an den Seiten mit einem Fräser vom Gehäuserand tre
 
 [[images/loecher_oben.jpg]]
 
+
 # Komponenten verbinden
 
 Die Komponenten nach dem Schalpplan verdrahten.
