@@ -8,48 +8,55 @@
 * Duo-LED rot/grün
 * 2x Widerstand 220R
 * Taster
-* Multiplex-Empfänger, der SRXL unterstützt
+* Multiplex-Empfänger, der SRXL unterstützt   1)
 * Akku (2s-Lipo, z.B. Hacker TOPFUEL ECO-RX 500-2S Pack)
+* Servokabel 10cm
+* Servoverlängerung 10cm
 * Schalter zum Abschalten der Versorgungsspannung
 * optional: Gehäuse (z.B. Kemo G01B)
 
+1) folgende Empfänger sind zu empfehlen  
+RX-4/9 FLEXX: Straßenpreis um 40,- Euro; gibt 13 Kanäle aus; SRXL v2 (noch nicht unterstützt!!!); kein Rückkanal  
+RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Überwachung der Akku-Spannung
 
 ## Schaltplan ##
 
-                           .-------------------.      
-                           |                   |
-          M-Link           |                   |       Spektrum-DSM-Module
-           .---.           |                   |              .---.
-      Data | o-------------| RX            11  |----------------o | RX
-           |   |           |                   |              |   |
-      Batt | o-------------| RAW           VCC |----------------o | VCC
-           |   |           |                   |              |   |
-      GND  | o-------------| GND           GND |----------------o | GND
-           '---'           |                   |              '---'
-                           |                   |
-                           |                   |
-                           |                   |
-                           |                 5 |----------------------------.
-                           |                   |                            |
-                           |                   |                            |
-                           |                 7 |---------------.            |
-                           |                   |               |            |
-                           |                 8 |------.        |            |
-                           |                   |      |        |            |
-                           |                   |     .-.       .-.          |
-                           '-------------------'     | |       | |          |
-                           Arduino Mini Pro 3.3V     | |220R   | |220R      |
-                                                     '-'       '-'          |
-                                                      |         |           |
-                                                      | red     | green     |
-                                                      V ->      V ->      | o
-                                                      -         -       |=|>
-                                                      |         |         | o
-                                                      '---------'           |
-                                                           |                |
-                                                           |                |
-                                                           |                |
-                                                          ---              ---
+                      .-------------------.      
+                      |                   |
+       M-Link         |                   |          Spektrum-Module
+        .---.         |                   |              .---.
+    Data| o-----------| RX            11  |----------------o | SIG
+        |   |         |                   |              |   |
+    Batt| o-----------| RAW           VCC |----------------o | VCC
+        |   |         |                   |              |   |
+    GND | o-----------| GND           GND |----------------o | GND
+        '---'         |                   |              '---'
+                      |                   |
+                      |                   |
+                      |                 5 |----------o> ShutDown (to power supply, optional)
+                      |                   |
+                      |                   |                     
+                      |                 6 |--------------------------.
+                      |                   |                          |
+                      |                   |                          |
+                      |                 7 |--------------.           |
+                      |                   |              |           |
+                      |                 8 |------.       |           |
+                      |                   |      |       |           |
+                      |                   |     .-.     .-.          |
+                      '-------------------'     | |     | |          |
+                      Arduino Mini Pro 3.3V     | |     | |          |
+                                                '-'     '-'          |
+                                                 |       |           |
+                                                 | red   | green     |
+                                                 V ->    V ->      | o
+                                                 -       -       |=|>
+                                                 |       |         | o
+                                                 '-------'           |
+                                                     |               |
+                                                     |               |
+                                                     |               |
+                                                    ---             ---
 
 ## Pinbelegung des Arduino Mini Pro ##
 
@@ -57,8 +64,12 @@
 
 (C) Arduino [Creative Commons Attribution ShareAlike 3.0]
 
+[Arduino Mini Pro Pinout](http://i.stack.imgur.com/oOtkU.png)
+
 
 ## Pinbelegung der verschiedenen DSM-Module ##
+
+**Aktuell wird nur das Full Range Modul unterstützt.**
 
 ### Short Range Modul X10EMTX ###
 
@@ -101,8 +112,9 @@ Anleitung DX4e: [https://www.spektrumrc.com/ProdInfo/Files/SPMR4400-Manual.pdf](
 Die Software kann hier herunter geladen werden:
 [https://github.com/patman13/SRXL2DSM-public/releases](https://github.com/patman13/SRXL2DSM-public/releases "Releases")
 
-Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet werden:
-[http://xloader.russemotto.com/](http://xloader.russemotto.com/ "XLoader")
+Um das hex-File in das Arduino-Board zu flashen, kann zum Beispiel eines der beiden Programme verwendet werden:
+* PC: [http://xloader.russemotto.com/](http://xloader.russemotto.com/ "XLoader")
+* Mac: [http://paulkaplan.me/HexUploader/](http://paulkaplan.me/HexUploader/ "HexUploader")
 
 
 # Bedienung #
@@ -124,19 +136,21 @@ Um das hex-File in das Arduino-Board zu flashen, kann das Tool XLoader verwendet
 
 ##  Meldungen über LEDs ##
 
-     Normaler Betrieb:		grün
+	Normaler Betrieb: grün
 
-     Binden-Vorbereitung:	grün blitzen              *    *   *   *   *   *
-                                                       *** *** *** *** *** ***
+	Pre-Binden:		grün Blitzen			   *    *   *   *   *   *
+											*** *** *** *** *** ***
+	Binden:			grün blinken schnell      **  **  **  **  **  **
+											**  **  **  **  **  **
 
-     Binden:				grün blinken schnell      **  **  **  **  **  **
-                                                        **  **  **  **  **  **
+	Rechweitentest:	rot blitzen                *    *   *   *   *   *
+											*** *** *** *** *** ***
 
-     Reichweitentest:		rot blitzen               *   *   *   *   *   *
-                                                       *** *** *** *** *** ***
+	Fehler:			rot blinken					****    ****    ****
+											****    ****    ****
 
-     Fehler:				rot blinken               ****    ****    ****
-                                                           ****    ****    ****
+	Shutdown:		rot/grün abwechselnd      	****    ****    ****
+											****    ****    ****
 
 
 # Vorbereitungen an der Fernsteueranlage #
@@ -162,9 +176,15 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
 ## Kanal-Zuordnung am Sender ##
 
-    | Kanal | Funktion    | Reverse |
-    |-------|-------------|---------|
-    | 1     | Gas         | nein    |
-    | 2     | Querruder   | ja      |
-    | 3     | Höhenruder  | nein    |
-    | 4     | Seitenruder | ja      |     
+    | Kanal | Funktion    | Reverse | Servoweg
+    |-------|-------------|---------|-------------|
+    | 1     | Gas         | nein    | -75% / +75%
+    | 2     | Querruder   | ja      | +75% / -75%
+    | 3     | Höhenruder  | nein    | -75% / +75%
+    | 4     | Seitenruder | ja      | +75% / -75%     
+
+
+## Empfänger-Akku-Spannung Warnung einstellen ##
+
+Damit man rechtzeitig mitbekommt, wann der Akku des Umsetzer-Moduls zur Neige geht, sollte man einen Alarm am Sender oder Empfänger einstellen.   
+z.B. 2s LiPo 6,6V
