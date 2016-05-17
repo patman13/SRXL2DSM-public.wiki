@@ -163,7 +163,7 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
 **Aktuell wird nur die Version 1 unterstützt.**
                                                      
-## SRXL (serielle Servoausgabe) am Empfänder aktivieren ##
+## SRXL (serielle Servoausgabe) am Empfänger aktivieren ##
 
 * MULTIPLEX Launcher starten
 * Unter „Weitere Einstellungen -> Optionen…“ folgenden Menüpunkt auswählen:
