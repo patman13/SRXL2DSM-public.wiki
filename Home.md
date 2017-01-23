@@ -16,7 +16,7 @@
 * optional: Gehäuse (z.B. Kemo G01B)
 
 1) folgende Empfänger sind zu empfehlen  
-RX-4/9 FLEXX: Straßenpreis um 40,- Euro; gibt 13 Kanäle aus; SRXL v2 (noch nicht unterstützt!!!); kein Rückkanal  
+RX-4/9 FLEXX: Straßenpreis um 40,- Euro; gibt 13 Kanäle aus; SRXL v2; kein Rückkanal  
 RX-5 M-LINK/RX-7 M-LINK: Straßenpreis um 60,- Euro; SRXL v1; Rückkanal zur Überwachung der Akku-Spannung
 
 ## Schaltplan ##
@@ -80,7 +80,7 @@ Anleitung MLP4DSM: [http://www.e-fliterc.com/ProdInfo/Files/EFLH3000-Manual.pdf]
     .
     |  O    O    O              |
     |  VCC  GND  RX             |
-	'---------------------------'
+    '---------------------------'
     Ansicht von unten, untere Seite ist Platinenrand
 
 * Betriebsspannung: 3,3V DC
@@ -155,14 +155,7 @@ Um das hex-File in das Arduino-Board zu flashen, kann zum Beispiel eines der bei
 
 # Vorbereitungen an der Fernsteueranlage #
   
-## SRXL Version des Empfängers ##
-Es gibt bei Multiplex zwei Versionen des SRXL Protokolls.
-(siehe: [http://www.multiplex-rc.de/service/downloads/schnittstellenbeschreibungen.html?eID=dam_frontend_push&docID=4233](http://www.multiplex-rc.de/service/downloads/schnittstellenbeschreibungen.html?eID=dam_frontend_push&docID=4233 "SRXL-MULTIPLEX V2"))
-
-Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfängers entnommen werden.
-
-**Aktuell wird nur die Version 1 unterstützt.**
-                                                     
+                                                   
 ## SRXL (serielle Servoausgabe) am Empfänger aktivieren ##
 
 * MULTIPLEX Launcher starten
@@ -178,10 +171,13 @@ Welche Version der jeweilige Empfänger ausgibt, muss der Anleitung des Empfäng
 
     | Kanal | Funktion    | Reverse | Servoweg
     |-------|-------------|---------|-------------|
-    | 1     | Gas         | nein    | -75% / +75%
-    | 2     | Querruder   | ja      | +75% / -75%
-    | 3     | Höhenruder  | nein    | -75% / +75%
-    | 4     | Seitenruder | ja      | +75% / -75%     
+    | 1     | Gas         | nein    | -72% / +72%
+    | 2     | Querruder   | ja      | +72% / -72%
+    | 3     | Höhenruder  | nein    | -72% / +72%
+    | 4     | Seitenruder | ja      | +72% / -72%     
+
+Der Servoweg von 72% ergibt, dass 100% am Multiplex-Sender 100% am Spektrum-Empfänger ergeben.
+Möchte man die möglichen 150% von Spektrum haben, dann muss man die Servowege auf 110% einstellen.
 
 
 ## Empfänger-Akku-Spannung Warnung einstellen ##
