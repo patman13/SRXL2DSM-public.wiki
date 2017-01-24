@@ -130,8 +130,12 @@ Um das hex-File in das Arduino-Board zu flashen, kann zum Beispiel eines der bei
 
 ### Reichweitentest ###
 
-* Taster im Betrieb für mind. 5s gedrückt halten --> Reichweitentest wird gestartet (Taster kann nun losgelassen werden)
-* Taster für mind. 5s gedrückt halten --> Reichweitentest wird beendet
+* Taster im Betrieb für mind. 5s gedrückt halten  
+  (Taster kann losgelassen werden, wenn LED erlischt)  
+  --> Reichweitentest wird gestartet
+* Taster für mind. 5s gedrückt halten  
+  (Taster kann losgelassen werden, wenn LED erlischt)  
+  --> Reichweitentest wird beendet
 
 
 ##  Meldungen über LEDs ##
